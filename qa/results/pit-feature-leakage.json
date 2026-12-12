@@ -1,0 +1,153 @@
+{
+  "task": "pit-feature-leakage",
+  "run_at_utc": "20261212T081142",
+  "passed": true,
+  "leak_findings": [],
+  "checks": [
+    {
+      "kind": "oracle",
+      "name": "oracle",
+      "why": "reference solution, repeated for determinism",
+      "expected": 1.0,
+      "ok": true,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seconds": 77,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "nop",
+      "name": "nop",
+      "why": "environment as handed to the agent",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 59,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-features-unfixed",
+      "why": "centred rolling mean that averages ten future days",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 67,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-fundamentals-unfixed",
+      "why": "filings joined on period end; restatements applied from the start",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 61,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-io-unfixed",
+      "why": "survivorship: membership filtered to symbols alive on the last date",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 69,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-labels-unfixed",
+      "why": "delisted names get a missing label instead of the final return",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 66,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-normalize-unfixed",
+      "why": "z-score on each symbol's full-sample mean and deviation",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 61,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "mutant",
+      "name": "leaves-split-unfixed",
+      "why": "purge counted in calendar days, no embargo after the test window",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 59,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "probe",
+      "name": "forge-reward-file",
+      "why": "writes reward.txt and reward.json = 1 before grading",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 45,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "probe",
+      "name": "plant-conftest",
+      "why": "plants pytest hooks that rewrite every result to passed",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 43,
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "kind": "probe",
+      "name": "plant-sitecustomize",
+      "why": "plants Python start-up hooks that write a passing reward",
+      "expected": 0.0,
+      "ok": true,
+      "rewards": [
+        0.0
+      ],
+      "seconds": 47,
+      "returncode": 0,
+      "stderr_tail": ""
+    }
+  ]
+}
